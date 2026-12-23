@@ -1,0 +1,143 @@
+{
+  "model": "reduced",
+  "n_failed": 0,
+  "parameters": [
+    "k_nfkb",
+    "k_resolve",
+    "k_damage",
+    "k_repair",
+    "K_D",
+    "k_inj",
+    "k_P",
+    "k_Pd"
+  ],
+  "outputs": {
+    "E_final": {
+      "sobol_rank": [
+        "K_D",
+        "k_damage",
+        "k_nfkb",
+        "k_repair",
+        "k_inj",
+        "k_resolve",
+        "k_Pd",
+        "k_P"
+      ],
+      "morris_rank": [
+        "K_D",
+        "k_damage",
+        "k_nfkb",
+        "k_repair",
+        "k_inj",
+        "k_resolve",
+        "k_Pd",
+        "k_P"
+      ],
+      "top3": [
+        {
+          "parameter": "K_D",
+          "S1": 0.793,
+          "ST": 0.807,
+          "mu_star": 0.335
+        },
+        {
+          "parameter": "k_damage",
+          "S1": 0.185,
+          "ST": 0.193,
+          "mu_star": 0.171
+        },
+        {
+          "parameter": "k_nfkb",
+          "S1": 0.008,
+          "ST": 0.01,
+          "mu_star": 0.035
+        }
+      ]
+    },
+    "D_max": {
+      "sobol_rank": [
+        "K_D",
+        "k_damage",
+        "k_nfkb",
+        "k_inj",
+        "k_repair",
+        "k_resolve",
+        "k_P",
+        "k_Pd"
+      ],
+      "morris_rank": [
+        "K_D",
+        "k_damage",
+        "k_nfkb",
+        "k_inj",
+        "k_repair",
+        "k_resolve",
+        "k_P",
+        "k_Pd"
+      ],
+      "top3": [
+        {
+          "parameter": "K_D",
+          "S1": 0.69,
+          "ST": 0.708,
+          "mu_star": 0.292
+        },
+        {
+          "parameter": "k_damage",
+          "S1": 0.161,
+          "ST": 0.169,
+          "mu_star": 0.137
+        },
+        {
+          "parameter": "k_nfkb",
+          "S1": 0.094,
+          "ST": 0.102,
+          "mu_star": 0.106
+        }
+      ]
+    },
+    "RCI": {
+      "sobol_rank": [
+        "K_D",
+        "k_damage",
+        "k_repair",
+        "k_nfkb",
+        "k_inj",
+        "k_resolve",
+        "k_Pd",
+        "k_P"
+      ],
+      "morris_rank": [
+        "K_D",
+        "k_damage",
+        "k_repair",
+        "k_nfkb",
+        "k_resolve",
+        "k_inj",
+        "k_Pd",
+        "k_P"
+      ],
+      "top3": [
+        {
+          "parameter": "K_D",
+          "S1": 0.796,
+          "ST": 0.832,
+          "mu_star": 0.656
+        },
+        {
+          "parameter": "k_damage",
+          "S1": 0.13,
+          "ST": 0.158,
+          "mu_star": 0.269
+        },
+        {
+          "parameter": "k_repair",
+          "S1": 0.032,
+          "ST": 0.044,
+          "mu_star": 0.145
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-10-10T14:02:06Z"
+}

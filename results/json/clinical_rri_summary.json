@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-07-11T15:01:53Z",
+  "dataset": "GSE16879 (Arijs 2009, infliximab response)",
+  "index": "rRI = z_repair - 0.5*(z_nfkb + z_damage)",
+  "hypothesis": "responders have higher baseline rRI",
+  "results": {
+    "UC": {
+      "disease": "UC",
+      "n": 24,
+      "n_responder": 8,
+      "n_nonresponder": 16,
+      "rri_median_responder": 0.04518587359011174,
+      "rri_median_nonresponder": 0.04576922692553309,
+      "mannwhitney_p": 0.568560827007455,
+      "roc_auc": 0.578125,
+      "discriminative_auc": 0.578125,
+      "direction": "higher rRI -> responder"
+    },
+    "CD": {
+      "disease": "CD",
+      "n": 37,
+      "n_responder": 20,
+      "n_nonresponder": 17,
+      "rri_median_responder": 0.016252312208691562,
+      "rri_median_nonresponder": -0.166839188061238,
+      "mannwhitney_p": 0.15644241702889536,
+      "roc_auc": 0.638235294117647,
+      "discriminative_auc": 0.638235294117647,
+      "direction": "higher rRI -> responder"
+    }
+  }
+}

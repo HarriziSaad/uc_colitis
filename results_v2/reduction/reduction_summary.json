@@ -1,0 +1,35 @@
+{
+  "chi2_full": 4.8815398414737015,
+  "n_params_full": 21,
+  "chi2_reduced": 10.071059488227126,
+  "n_params_reduced": 8,
+  "accepted_simplifications": [
+    "no I\u2192E injury (k_inflam=0)",
+    "Hill h=4 (upper limit)",
+    "ICs fixed at control means",
+    "fast repair activation (k_r=10)",
+    "no I brake on repair (alpha_R=0)",
+    "fast restitution (k_epi=10)",
+    "no R\u2192I suppression (beta_R=0)",
+    "R does not decay (k_d=0)",
+    "fast M filter (tau=0.5)",
+    "no D\u2192I feedback (alpha=0)"
+  ],
+  "fixed_values": {
+    "k_inflam": 0.0,
+    "h": 4.0,
+    "y0_E": 0.8137871666862203,
+    "y0_I": 0.009709459812936,
+    "y0_D": 0.0179922862043638,
+    "y0_P": 0.2239191216687124,
+    "k_r": 10.0,
+    "alpha_R": 0.0,
+    "k_epi": 10.0,
+    "beta_R": 0.0,
+    "k_d": 0.0,
+    "tau": 0.5,
+    "alpha": 0.0
+  },
+  "sem_floor_sd": 0.05,
+  "minutes": 95.70075197666668
+}

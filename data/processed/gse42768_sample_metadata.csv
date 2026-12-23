@@ -1,0 +1,31 @@
+gsm,day,title,source
+GSM1049645,0,A1_control,control mouse receiving normal drinking water throughout
+GSM1049646,0,A2_control,control mouse receiving normal drinking water throughout
+GSM1049647,0,A5_control,control mouse receiving normal drinking water throughout
+GSM1049668,0,L1_control,control mouse receiving normal drinking water throughout
+GSM1049669,0,L2_control,control mouse receiving normal drinking water throughout
+GSM1049648,3,B2_acute,acute colitis mouse receiving 7 days of DSS without recovery period prior to sacrifice
+GSM1049649,3,B3_acute,acute colitis mouse receiving 7 days of DSS without recovery period prior to sacrifice
+GSM1049650,3,B4_acute,acute colitis mouse receiving 7 days of DSS without recovery period prior to sacrifice
+GSM1049651,3,C1_acute,acute colitis mouse receiving 7 days of DSS without recovery period prior to sacrifice
+GSM1049652,3,C3_acute,acute colitis mouse receiving 7 days of DSS without recovery period prior to sacrifice
+GSM1049663,7,J1_1cylcle,1 cycle DSS mouse (DSS for 7 days followed by a recovery period of 2 weeks with normal drinking water)
+GSM1049664,7,J5_1cylcle,1 cycle DSS mouse (DSS for 7 days followed by a recovery period of 2 weeks with normal drinking water)
+GSM1049665,7,K1_1cycle,1 cycle DSS mouse (DSS for 7 days followed by a recovery period of 2 weeks with normal drinking water)
+GSM1049666,7,K2_1cycle,1 cycle DSS mouse (DSS for 7 days followed by a recovery period of 2 weeks with normal drinking water)
+GSM1049667,7,K3_1cycle,1 cycle DSS mouse (DSS for 7 days followed by a recovery period of 2 weeks with normal drinking water)
+GSM1049653,14,D4_2cycles,2 cycles DSS mouse (DSS cycle was repeated twice)
+GSM1049654,14,D5_2cycles,2 cycles DSS mouse (DSS cycle was repeated twice)
+GSM1049655,14,E2_2cycles,2 cycles DSS mouse (DSS cycle was repeated twice)
+GSM1049656,14,E3_2cycles,2 cycles DSS mouse (DSS cycle was repeated twice)
+GSM1049657,14,E4_2cycles,2 cycles DSS mouse (DSS cycle was repeated twice)
+GSM1049658,21,F1_3cycles,3 cycles DSS mouse (DSS cycle was repeated three times)
+GSM1049659,21,F3_3cycles,3 cycles DSS mouse (DSS cycle was repeated three times)
+GSM1049660,21,F5_3cycles,3 cycles DSS mouse (DSS cycle was repeated three times)
+GSM1049661,21,G2_3cycles,3 cycles DSS mouse (DSS cycle was repeated three times)
+GSM1049662,21,G3_3cycles,3 cycles DSS mouse (DSS cycle was repeated three times)
+GSM1049670,28,M1_2cyclesrecov,mouse receiving 2 cycles of DSS followed by an additional recovery period of 3 weeks with normal drinking water
+GSM1049671,28,M3_2cyclesrecov,mouse receiving 2 cycles of DSS followed by an additional recovery period of 3 weeks with normal drinking water
+GSM1049672,28,M5_2cyclesrecov,mouse receiving 2 cycles of DSS followed by an additional recovery period of 3 weeks with normal drinking water
+GSM1049673,28,N2_2cyclesrecov,mouse receiving 2 cycles of DSS followed by an additional recovery period of 3 weeks with normal drinking water
+GSM1049674,28,N3_2cyclesrecov,mouse receiving 2 cycles of DSS followed by an additional recovery period of 3 weeks with normal drinking water

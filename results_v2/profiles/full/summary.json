@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-10-10T14:16:40Z",
+  "model": "full",
+  "n_free": 21,
+  "chi2_opt": 4.897521592303397,
+  "chi2_min": 4.897273144262559,
+  "threshold": 3.84,
+  "noise": "SEM = max(SD, 0.05)/sqrt(5)",
+  "counts": {
+    "bounded on one side only": 10,
+    "not identifiable within bounds": 9,
+    "identifiable": 2
+  },
+  "verdicts": {
+    "k_inflam": "bounded on one side only",
+    "k_epi": "bounded on one side only",
+    "k_nfkb": "bounded on one side only",
+    "alpha": "bounded on one side only",
+    "k_resolve": "bounded on one side only",
+    "beta_R": "not identifiable within bounds",
+    "k_damage": "identifiable",
+    "k_repair": "bounded on one side only",
+    "k_r": "not identifiable within bounds",
+    "k_d": "bounded on one side only",
+    "K_D": "not identifiable within bounds",
+    "tau": "not identifiable within bounds",
+    "h": "not identifiable within bounds",
+    "alpha_R": "not identifiable within bounds",
+    "k_inj": "not identifiable within bounds",
+    "k_P": "bounded on one side only",
+    "k_Pd": "identifiable",
+    "y0_E": "not identifiable within bounds",
+    "y0_I": "bounded on one side only",
+    "y0_D": "bounded on one side only",
+    "y0_P": "not identifiable within bounds"
+  },
+  "n_acceptable_sets": 308,
+  "rci_best": 0.27937772685766094,
+  "rci_min": 0.018754587380515757,
+  "rci_max": 1.0269614206591826,
+  "repair_switch_max_M_over_KD": {
+    "best": 0.9442082696320405,
+    "min": 0.10486597658407908,
+    "max": 46.36571500064181
+  },
+  "fraction_sets_where_M_reaches_KD": 0.237012987012987,
+  "minutes": 13.3844399883333
+}

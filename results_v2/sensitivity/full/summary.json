@@ -1,0 +1,206 @@
+{
+  "model": "full",
+  "n_failed": 0,
+  "parameters": [
+    "k_inflam",
+    "k_epi",
+    "k_nfkb",
+    "alpha",
+    "k_resolve",
+    "beta_R",
+    "k_damage",
+    "k_repair",
+    "k_r",
+    "k_d",
+    "K_D",
+    "tau",
+    "h",
+    "alpha_R",
+    "k_inj",
+    "k_P",
+    "k_Pd"
+  ],
+  "outputs": {
+    "E_final": {
+      "sobol_rank": [
+        "K_D",
+        "k_epi",
+        "k_r",
+        "k_damage",
+        "k_d",
+        "h",
+        "k_repair",
+        "k_nfkb",
+        "alpha",
+        "alpha_R",
+        "tau",
+        "beta_R",
+        "k_inj",
+        "k_resolve",
+        "k_inflam",
+        "k_Pd",
+        "k_P"
+      ],
+      "morris_rank": [
+        "K_D",
+        "k_epi",
+        "k_r",
+        "k_damage",
+        "k_d",
+        "h",
+        "k_repair",
+        "k_nfkb",
+        "alpha",
+        "alpha_R",
+        "tau",
+        "beta_R",
+        "k_inj",
+        "k_resolve",
+        "k_inflam",
+        "k_Pd",
+        "k_P"
+      ],
+      "top3": [
+        {
+          "parameter": "K_D",
+          "S1": 0.465,
+          "ST": 0.512,
+          "mu_star": 0.383
+        },
+        {
+          "parameter": "k_epi",
+          "S1": 0.189,
+          "ST": 0.206,
+          "mu_star": 0.246
+        },
+        {
+          "parameter": "k_r",
+          "S1": 0.084,
+          "ST": 0.102,
+          "mu_star": 0.163
+        }
+      ]
+    },
+    "D_max": {
+      "sobol_rank": [
+        "k_damage",
+        "K_D",
+        "h",
+        "k_r",
+        "k_repair",
+        "k_nfkb",
+        "tau",
+        "k_resolve",
+        "alpha",
+        "alpha_R",
+        "k_inj",
+        "k_d",
+        "beta_R",
+        "k_epi",
+        "k_Pd",
+        "k_inflam",
+        "k_P"
+      ],
+      "morris_rank": [
+        "k_damage",
+        "K_D",
+        "h",
+        "k_r",
+        "k_repair",
+        "k_nfkb",
+        "tau",
+        "k_resolve",
+        "alpha",
+        "alpha_R",
+        "k_inj",
+        "k_d",
+        "beta_R",
+        "k_epi",
+        "k_Pd",
+        "k_inflam",
+        "k_P"
+      ],
+      "top3": [
+        {
+          "parameter": "k_damage",
+          "S1": 0.511,
+          "ST": 0.518,
+          "mu_star": 0.301
+        },
+        {
+          "parameter": "K_D",
+          "S1": 0.267,
+          "ST": 0.275,
+          "mu_star": 0.219
+        },
+        {
+          "parameter": "h",
+          "S1": 0.043,
+          "ST": 0.047,
+          "mu_star": 0.09
+        }
+      ]
+    },
+    "RCI": {
+      "sobol_rank": [
+        "K_D",
+        "k_r",
+        "k_d",
+        "k_nfkb",
+        "k_damage",
+        "h",
+        "alpha",
+        "k_repair",
+        "beta_R",
+        "alpha_R",
+        "k_resolve",
+        "k_inj",
+        "tau",
+        "k_Pd",
+        "k_epi",
+        "k_inflam",
+        "k_P"
+      ],
+      "morris_rank": [
+        "K_D",
+        "k_r",
+        "k_d",
+        "k_nfkb",
+        "k_damage",
+        "h",
+        "alpha",
+        "k_repair",
+        "alpha_R",
+        "beta_R",
+        "k_resolve",
+        "tau",
+        "k_inj",
+        "k_Pd",
+        "k_epi",
+        "k_P",
+        "k_inflam"
+      ],
+      "top3": [
+        {
+          "parameter": "K_D",
+          "S1": 0.459,
+          "ST": 0.543,
+          "mu_star": 0.734
+        },
+        {
+          "parameter": "k_r",
+          "S1": 0.115,
+          "ST": 0.152,
+          "mu_star": 0.357
+        },
+        {
+          "parameter": "k_d",
+          "S1": 0.076,
+          "ST": 0.103,
+          "mu_star": 0.291
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-10-10T14:01:10Z"
+}

@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-10-09T16:43:34Z",
+  "model": "reduced",
+  "n_free": 8,
+  "chi2_opt": 10.071059488235377,
+  "chi2_min": 9.864592882027589,
+  "threshold": 3.84,
+  "noise": "SEM = max(SD, 0.05)/sqrt(5)",
+  "counts": {
+    "bounded on one side only": 5,
+    "identifiable": 2,
+    "not identifiable within bounds": 1
+  },
+  "verdicts": {
+    "k_nfkb": "identifiable",
+    "k_resolve": "bounded on one side only",
+    "k_damage": "bounded on one side only",
+    "k_repair": "bounded on one side only",
+    "K_D": "bounded on one side only",
+    "k_inj": "not identifiable within bounds",
+    "k_P": "bounded on one side only",
+    "k_Pd": "identifiable"
+  },
+  "n_acceptable_sets": 88,
+  "rci_best": 0.29734659577507705,
+  "rci_min": 0.03297999512904835,
+  "rci_max": 0.9567088963200426,
+  "repair_switch_max_M_over_KD": {
+    "best": 0.2599581070497922,
+    "min": 0.13285799764399925,
+    "max": 0.4080706240864787
+  },
+  "fraction_sets_where_M_reaches_KD": 0.0,
+  "minutes": 3.788055414999993
+}

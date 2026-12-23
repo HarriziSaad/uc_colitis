@@ -1,0 +1,621 @@
+{
+  "round": 10,
+  "chi_full": 4.8815398414737015,
+  "full": {
+    "k_inflam": 0.01,
+    "k_epi": 0.5947305279071888,
+    "k_nfkb": 1.684219844389448,
+    "alpha": 3.063986449496192,
+    "k_resolve": 0.3653031676095954,
+    "beta_R": 4.999999999999999,
+    "k_damage": 0.1733340372039746,
+    "k_repair": 0.5725462858168925,
+    "k_r": 0.7517684024237415,
+    "k_d": 0.0878866464884922,
+    "K_D": 0.6383421580874027,
+    "tau": 6.999999999999999,
+    "h": 4.0,
+    "alpha_R": 4.999999999999999,
+    "k_inj": 0.6085240799125496,
+    "k_P": 0.1022394685008148,
+    "k_Pd": 0.0704843928582065,
+    "y0_E": 0.8106601641227643,
+    "y0_I": 0.0097326001533205,
+    "y0_D": 0.0177836663642661,
+    "y0_P": 0.2232719073295039
+  },
+  "current": {
+    "k_inflam": 0.0,
+    "h": 4.0,
+    "y0_E": 0.8137871666862203,
+    "y0_I": 0.009709459812936,
+    "y0_D": 0.0179922862043638,
+    "y0_P": 0.2239191216687124,
+    "k_r": 10.0,
+    "alpha_R": 0.0,
+    "k_epi": 10.0,
+    "beta_R": 0.0,
+    "k_d": 0.0,
+    "tau": 0.5,
+    "alpha": 0.0,
+    "k_nfkb": 1.0699278515023947,
+    "k_resolve": 0.010000000000000004,
+    "k_damage": 3.2476454608874423,
+    "k_repair": 9.50641266935043,
+    "K_D": 2.952375566743029,
+    "k_inj": 0.10014890816146736,
+    "k_P": 0.10231338044662786,
+    "k_Pd": 0.07048654477410635
+  },
+  "accepted": {
+    "k_inflam": 0.0,
+    "h": 4.0,
+    "y0_E": null,
+    "y0_I": null,
+    "y0_D": null,
+    "y0_P": null,
+    "k_r": 10.0,
+    "alpha_R": 0.0,
+    "k_epi": 10.0,
+    "beta_R": 0.0,
+    "k_d": 0.0,
+    "tau": 0.5,
+    "alpha": 0.0
+  },
+  "accepted_names": [
+    "no I\u2192E injury (k_inflam=0)",
+    "Hill h=4 (upper limit)",
+    "ICs fixed at control means",
+    "fast repair activation (k_r=10)",
+    "no I brake on repair (alpha_R=0)",
+    "fast restitution (k_epi=10)",
+    "no R\u2192I suppression (beta_R=0)",
+    "R does not decay (k_d=0)",
+    "fast M filter (tau=0.5)",
+    "no D\u2192I feedback (alpha=0)"
+  ],
+  "steps": [
+    {
+      "round": 1,
+      "candidate": "no I\u2192E injury (k_inflam=0)",
+      "chi2": 4.881539845731735,
+      "delta_chi2_vs_full": 0.0,
+      "df_total": 1,
+      "p_vs_full": 1.0,
+      "mean_r2": 0.8448122847692914,
+      "accepted": true
+    },
+    {
+      "round": 1,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 7.149214467009918,
+      "delta_chi2_vs_full": 2.267674621278182,
+      "df_total": 1,
+      "p_vs_full": 0.1320979776204884,
+      "mean_r2": 0.8521528703968223
+    },
+    {
+      "round": 1,
+      "candidate": "no I brake on repair (alpha_R=0)",
+      "chi2": 5.460461949093769,
+      "delta_chi2_vs_full": 0.578922103362034,
+      "df_total": 1,
+      "p_vs_full": 0.4467351324014053,
+      "mean_r2": 0.8319750426910132
+    },
+    {
+      "round": 1,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 9.02757832081883,
+      "delta_chi2_vs_full": 4.146038475087094,
+      "df_total": 1,
+      "p_vs_full": 0.04173205006795238,
+      "mean_r2": 0.754574623452567
+    },
+    {
+      "round": 1,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 7.853395271135916,
+      "delta_chi2_vs_full": 2.971855425404181,
+      "df_total": 1,
+      "p_vs_full": 0.08472462921655073,
+      "mean_r2": 0.828422528012915
+    },
+    {
+      "round": 1,
+      "candidate": "no Hill cooperativity (h=1)",
+      "chi2": 6.5256382238678805,
+      "delta_chi2_vs_full": 1.6440983781361451,
+      "df_total": 1,
+      "p_vs_full": 0.19976408053472094,
+      "mean_r2": 0.8442339311146811
+    },
+    {
+      "round": 1,
+      "candidate": "Hill h=2",
+      "chi2": 5.313631251669048,
+      "delta_chi2_vs_full": 0.4320914059373129,
+      "df_total": 1,
+      "p_vs_full": 0.5109645076271052,
+      "mean_r2": 0.845789672860654
+    },
+    {
+      "round": 1,
+      "candidate": "Hill h=4 (upper limit)",
+      "chi2": 4.8972731911882965,
+      "delta_chi2_vs_full": 0.015733345456561132,
+      "df_total": 1,
+      "p_vs_full": 0.9001810546082115,
+      "mean_r2": 0.8427724989431703
+    },
+    {
+      "round": 1,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 6.487746465079539,
+      "delta_chi2_vs_full": 1.6062066193478035,
+      "df_total": 1,
+      "p_vs_full": 0.20502585532727044,
+      "mean_r2": 0.8476214014425933
+    },
+    {
+      "round": 1,
+      "candidate": "fast restitution (k_epi=10)",
+      "chi2": 6.179209179625375,
+      "delta_chi2_vs_full": 1.2976693338936398,
+      "df_total": 1,
+      "p_vs_full": 0.25463938581024226,
+      "mean_r2": 0.8328334685680383
+    },
+    {
+      "round": 1,
+      "candidate": "fast repair activation (k_r=10)",
+      "chi2": 5.006444681466535,
+      "delta_chi2_vs_full": 0.12490483573479949,
+      "df_total": 1,
+      "p_vs_full": 0.7237745069048606,
+      "mean_r2": 0.8352589126827795
+    },
+    {
+      "round": 1,
+      "candidate": "ICs fixed at control means",
+      "chi2": 4.898022388877834,
+      "delta_chi2_vs_full": 0.01648254314609865,
+      "df_total": 4,
+      "p_vs_full": 0.9999662267245031,
+      "mean_r2": 0.8426853846443794
+    },
+    {
+      "round": 2,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 7.0950058275344,
+      "delta_chi2_vs_full": 2.213465986060698,
+      "df_total": 2,
+      "p_vs_full": 0.33063739316129814,
+      "mean_r2": 0.855638459623611
+    },
+    {
+      "round": 2,
+      "candidate": "no I brake on repair (alpha_R=0)",
+      "chi2": 5.411019613821022,
+      "delta_chi2_vs_full": 0.5294797723473206,
+      "df_total": 2,
+      "p_vs_full": 0.7674055368076165,
+      "mean_r2": 0.8372438908715303
+    },
+    {
+      "round": 2,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 23.11511322174936,
+      "delta_chi2_vs_full": 18.233573380275658,
+      "df_total": 2,
+      "p_vs_full": 0.00010980695481511376,
+      "mean_r2": 0.39636950611290483
+    },
+    {
+      "round": 2,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 7.631961230726389,
+      "delta_chi2_vs_full": 2.750421389252687,
+      "df_total": 2,
+      "p_vs_full": 0.25278632947224555,
+      "mean_r2": 0.8435137774009263
+    },
+    {
+      "round": 2,
+      "candidate": "no Hill cooperativity (h=1)",
+      "chi2": 6.497714197852836,
+      "delta_chi2_vs_full": 1.6161743563791342,
+      "df_total": 2,
+      "p_vs_full": 0.4457098147964793,
+      "mean_r2": 0.8495514626762094
+    },
+    {
+      "round": 2,
+      "candidate": "Hill h=2",
+      "chi2": 5.282459902122631,
+      "delta_chi2_vs_full": 0.4009200606489296,
+      "df_total": 2,
+      "p_vs_full": 0.8183541987238457,
+      "mean_r2": 0.8480205083212456
+    },
+    {
+      "round": 2,
+      "candidate": "Hill h=4 (upper limit)",
+      "chi2": 4.8815398414737015,
+      "delta_chi2_vs_full": 0.0,
+      "df_total": 2,
+      "p_vs_full": 1.0,
+      "mean_r2": 0.8448127661229712,
+      "accepted": true
+    },
+    {
+      "round": 2,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 6.45918832545479,
+      "delta_chi2_vs_full": 1.577648483981089,
+      "df_total": 2,
+      "p_vs_full": 0.4543787207575274,
+      "mean_r2": 0.8503115507124598
+    },
+    {
+      "round": 2,
+      "candidate": "fast restitution (k_epi=10)",
+      "chi2": 7.077842948008343,
+      "delta_chi2_vs_full": 2.196303106534642,
+      "df_total": 2,
+      "p_vs_full": 0.33348694718521527,
+      "mean_r2": 0.8489676436714818
+    },
+    {
+      "round": 2,
+      "candidate": "fast repair activation (k_r=10)",
+      "chi2": 4.998618645297581,
+      "delta_chi2_vs_full": 0.1170788038238797,
+      "df_total": 2,
+      "p_vs_full": 0.9431410781058324,
+      "mean_r2": 0.8366209062728605
+    },
+    {
+      "round": 2,
+      "candidate": "ICs fixed at control means",
+      "chi2": 4.883779650294426,
+      "delta_chi2_vs_full": 0.002239808820724498,
+      "df_total": 5,
+      "p_vs_full": 0.9999999873808882,
+      "mean_r2": 0.8448249309288963
+    },
+    {
+      "round": 3,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 7.070410458988686,
+      "delta_chi2_vs_full": 2.1888706175149846,
+      "df_total": 3,
+      "p_vs_full": 0.5341438380695653,
+      "mean_r2": 0.8571193875027651
+    },
+    {
+      "round": 3,
+      "candidate": "no I brake on repair (alpha_R=0)",
+      "chi2": 5.331352743197567,
+      "delta_chi2_vs_full": 0.4498129017238659,
+      "df_total": 3,
+      "p_vs_full": 0.9297705474737765,
+      "mean_r2": 0.8419109554531096
+    },
+    {
+      "round": 3,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 7.580254633942118,
+      "delta_chi2_vs_full": 2.698714792468417,
+      "df_total": 3,
+      "p_vs_full": 0.44044574610226483,
+      "mean_r2": 0.8308237244313138
+    },
+    {
+      "round": 3,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 7.6265783204265745,
+      "delta_chi2_vs_full": 2.745038478952873,
+      "df_total": 3,
+      "p_vs_full": 0.43262765618854326,
+      "mean_r2": 0.8416927538053642
+    },
+    {
+      "round": 3,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 6.451393028843278,
+      "delta_chi2_vs_full": 1.569853187369577,
+      "df_total": 3,
+      "p_vs_full": 0.6662445582380958,
+      "mean_r2": 0.8499182494683478
+    },
+    {
+      "round": 3,
+      "candidate": "fast restitution (k_epi=10)",
+      "chi2": 7.820657507666211,
+      "delta_chi2_vs_full": 2.9391176661925096,
+      "df_total": 3,
+      "p_vs_full": 0.40110760070128015,
+      "mean_r2": 0.8256508487404195
+    },
+    {
+      "round": 3,
+      "candidate": "fast repair activation (k_r=10)",
+      "chi2": 5.207617632969699,
+      "delta_chi2_vs_full": 0.32607779149599736,
+      "df_total": 3,
+      "p_vs_full": 0.9550516079374397,
+      "mean_r2": 0.8205043699106772
+    },
+    {
+      "round": 3,
+      "candidate": "ICs fixed at control means",
+      "chi2": 4.883780079012761,
+      "delta_chi2_vs_full": 0.002240237539059109,
+      "df_total": 6,
+      "p_vs_full": 0.9999999997659675,
+      "mean_r2": 0.8448154956247997,
+      "accepted": true
+    },
+    {
+      "round": 4,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 7.059043138851818,
+      "delta_chi2_vs_full": 2.1775032973781165,
+      "df_total": 7,
+      "p_vs_full": 0.9493660486474423,
+      "mean_r2": 0.858053715040246
+    },
+    {
+      "round": 4,
+      "candidate": "no I brake on repair (alpha_R=0)",
+      "chi2": 5.335407541335264,
+      "delta_chi2_vs_full": 0.4538676998615623,
+      "df_total": 7,
+      "p_vs_full": 0.9995984825173428,
+      "mean_r2": 0.8421316258679893
+    },
+    {
+      "round": 4,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 163.70977157795028,
+      "delta_chi2_vs_full": 158.82823173647657,
+      "df_total": 7,
+      "p_vs_full": 5.659377199780656e-31,
+      "mean_r2": -0.12791369879504402
+    },
+    {
+      "round": 4,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 7.589661006442813,
+      "delta_chi2_vs_full": 2.7081211649691115,
+      "df_total": 7,
+      "p_vs_full": 0.9106277639457402,
+      "mean_r2": 0.8496567294180625
+    },
+    {
+      "round": 4,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 6.443923925186978,
+      "delta_chi2_vs_full": 1.562384083713277,
+      "df_total": 7,
+      "p_vs_full": 0.9800710010247193,
+      "mean_r2": 0.8484978659837252
+    },
+    {
+      "round": 4,
+      "candidate": "fast restitution (k_epi=10)",
+      "chi2": 7.031557503945596,
+      "delta_chi2_vs_full": 2.1500176624718943,
+      "df_total": 7,
+      "p_vs_full": 0.9510724905038612,
+      "mean_r2": 0.8509724591185952
+    },
+    {
+      "round": 4,
+      "candidate": "fast repair activation (k_r=10)",
+      "chi2": 5.237478840520017,
+      "delta_chi2_vs_full": 0.355938999046316,
+      "df_total": 7,
+      "p_vs_full": 0.9998218982229509,
+      "mean_r2": 0.8174763689839035,
+      "accepted": true
+    },
+    {
+      "round": 5,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 7.1066551257312724,
+      "delta_chi2_vs_full": 2.225115284257571,
+      "df_total": 8,
+      "p_vs_full": 0.9733208346744716,
+      "mean_r2": 0.8548665293917417
+    },
+    {
+      "round": 5,
+      "candidate": "no I brake on repair (alpha_R=0)",
+      "chi2": 5.820633614498921,
+      "delta_chi2_vs_full": 0.9390937730252196,
+      "df_total": 8,
+      "p_vs_full": 0.998604664409972,
+      "mean_r2": 0.8047122969929433,
+      "accepted": true
+    },
+    {
+      "round": 5,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 26.025853698527616,
+      "delta_chi2_vs_full": 21.144313857053916,
+      "df_total": 8,
+      "p_vs_full": 0.006773793652463256,
+      "mean_r2": 0.5741891434193745
+    },
+    {
+      "round": 5,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 7.547861496264539,
+      "delta_chi2_vs_full": 2.6663216547908375,
+      "df_total": 8,
+      "p_vs_full": 0.9535236594729919,
+      "mean_r2": 0.8555493515772383
+    },
+    {
+      "round": 5,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 6.724483500014705,
+      "delta_chi2_vs_full": 1.842943658541004,
+      "df_total": 8,
+      "p_vs_full": 0.9854538993828006,
+      "mean_r2": 0.843122665483976
+    },
+    {
+      "round": 5,
+      "candidate": "fast restitution (k_epi=10)",
+      "chi2": 8.306044013735397,
+      "delta_chi2_vs_full": 3.4245041722616953,
+      "df_total": 8,
+      "p_vs_full": 0.9049692440491693,
+      "mean_r2": 0.8175514517282902
+    },
+    {
+      "round": 6,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 7.075182598946042,
+      "delta_chi2_vs_full": 2.1936427574723405,
+      "df_total": 9,
+      "p_vs_full": 0.9880220830798427,
+      "mean_r2": 0.8566592396197312
+    },
+    {
+      "round": 6,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 119.24843901772965,
+      "delta_chi2_vs_full": 114.36689917625596,
+      "df_total": 9,
+      "p_vs_full": 1.8935112490772813e-20,
+      "mean_r2": -1.2325696355550293
+    },
+    {
+      "round": 6,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 7.54682127518683,
+      "delta_chi2_vs_full": 2.6652814337131288,
+      "df_total": 9,
+      "p_vs_full": 0.9761031640137028,
+      "mean_r2": 0.849907280319238
+    },
+    {
+      "round": 6,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 6.8988890585058815,
+      "delta_chi2_vs_full": 2.01734921703218,
+      "df_total": 9,
+      "p_vs_full": 0.9911902683955991,
+      "mean_r2": 0.8413943293331614
+    },
+    {
+      "round": 6,
+      "candidate": "fast restitution (k_epi=10)",
+      "chi2": 6.322923092765531,
+      "delta_chi2_vs_full": 1.4413832512918292,
+      "df_total": 9,
+      "p_vs_full": 0.9975587063268616,
+      "mean_r2": 0.8165545708114259,
+      "accepted": true
+    },
+    {
+      "round": 7,
+      "candidate": "no R\u2192I suppression (beta_R=0)",
+      "chi2": 6.9670345873755055,
+      "delta_chi2_vs_full": 2.085494745901804,
+      "df_total": 10,
+      "p_vs_full": 0.9956418977922441,
+      "mean_r2": 0.812020231762324,
+      "accepted": true
+    },
+    {
+      "round": 7,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 9.099158528594904,
+      "delta_chi2_vs_full": 4.2176186871212025,
+      "df_total": 10,
+      "p_vs_full": 0.9369962418684175,
+      "mean_r2": 0.7432713396180625
+    },
+    {
+      "round": 7,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 9.830269643069547,
+      "delta_chi2_vs_full": 4.948729801595846,
+      "df_total": 10,
+      "p_vs_full": 0.8945764732267694,
+      "mean_r2": 0.7965207351574647
+    },
+    {
+      "round": 7,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 8.386833571793598,
+      "delta_chi2_vs_full": 3.505293730319897,
+      "df_total": 10,
+      "p_vs_full": 0.9669183291023811,
+      "mean_r2": 0.7787416231259947
+    },
+    {
+      "round": 8,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 9.138107352492089,
+      "delta_chi2_vs_full": 4.256567511018387,
+      "df_total": 11,
+      "p_vs_full": 0.9618018545481636,
+      "mean_r2": 0.7401392080892217
+    },
+    {
+      "round": 8,
+      "candidate": "R does not decay (k_d=0)",
+      "chi2": 8.246799559223174,
+      "delta_chi2_vs_full": 3.3652597177494723,
+      "df_total": 11,
+      "p_vs_full": 0.9849653815102042,
+      "mean_r2": 0.8168691287370169,
+      "accepted": true
+    },
+    {
+      "round": 8,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 8.900515121343853,
+      "delta_chi2_vs_full": 4.018975279870151,
+      "df_total": 11,
+      "p_vs_full": 0.9693586592176577,
+      "mean_r2": 0.7711232286882664
+    },
+    {
+      "round": 9,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 10.071505338816365,
+      "delta_chi2_vs_full": 5.189965497342664,
+      "df_total": 12,
+      "p_vs_full": 0.9513309592392665,
+      "mean_r2": 0.7806937434657271
+    },
+    {
+      "round": 9,
+      "candidate": "fast M filter (tau=0.5)",
+      "chi2": 8.568782813917448,
+      "delta_chi2_vs_full": 3.6872429724437463,
+      "df_total": 12,
+      "p_vs_full": 0.9884419521033212,
+      "mean_r2": 0.8513786374300496,
+      "accepted": true
+    },
+    {
+      "round": 10,
+      "candidate": "no D\u2192I feedback (alpha=0)",
+      "chi2": 10.071059488227126,
+      "delta_chi2_vs_full": 5.189519646753425,
+      "df_total": 13,
+      "p_vs_full": 0.970780602361295,
+      "mean_r2": 0.7798273401720761,
+      "accepted": true
+    }
+  ],
+  "stopped": false
+}

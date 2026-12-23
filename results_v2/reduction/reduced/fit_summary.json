@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-10-09T16:22:07Z",
+  "chi2": 10.071059488227126,
+  "n_data_points": 24,
+  "n_fit_params": 8,
+  "fixed": {
+    "k_inflam": 0.0,
+    "h": 4.0,
+    "y0_E": 0.8137871666862203,
+    "y0_I": 0.009709459812936,
+    "y0_D": 0.0179922862043638,
+    "y0_P": 0.2239191216687124,
+    "k_r": 10.0,
+    "alpha_R": 0.0,
+    "k_epi": 10.0,
+    "beta_R": 0.0,
+    "k_d": 0.0,
+    "tau": 0.5,
+    "alpha": 0.0
+  },
+  "r2_per_signature": {
+    "epithelial": 0.5789095518150377,
+    "nfkb": 0.729325307971742,
+    "damage": 0.8938631691314597,
+    "repair": 0.9172113317700652
+  },
+  "mean_r2": 0.7798273401720761,
+  "params_at_bounds": [
+    "k_resolve",
+    "k_repair",
+    "k_inj"
+  ],
+  "trajectory_range_main_arm": {
+    "E": [
+      0.04499182531556351,
+      0.8137871666862203
+    ],
+    "I": [
+      0.009709459812936,
+      0.7834485808669404
+    ],
+    "D": [
+      0.0179922862043638,
+      0.7961819482038073
+    ],
+    "M": [
+      0.0179922862043638,
+      0.7682570292937355
+    ],
+    "R": [
+      0.0,
+      0.36471616602957996
+    ],
+    "P": [
+      0.17431312040842767,
+      0.48225957185478685
+    ]
+  },
+  "model": "reduced",
+  "accepted_simplifications": [
+    "no I\u2192E injury (k_inflam=0)",
+    "Hill h=4 (upper limit)",
+    "ICs fixed at control means",
+    "fast repair activation (k_r=10)",
+    "no I brake on repair (alpha_R=0)",
+    "fast restitution (k_epi=10)",
+    "no R\u2192I suppression (beta_R=0)",
+    "R does not decay (k_d=0)",
+    "fast M filter (tau=0.5)",
+    "no D\u2192I feedback (alpha=0)"
+  ],
+  "chi2_full": 4.8815398414737015,
+  "delta_chi2": 5.189519646753425,
+  "p_vs_full": 0.970780602361295
+}
